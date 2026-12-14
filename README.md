@@ -1,5 +1,5 @@
 # Algorithms for ptychographic phase retrieval
-**Author:** [Yunhui Gao](https://github.com/Yunhui-Gao) (gyh21@mails.tsinghua.edu.cn)
+**Author:** [Yunhui Gao](https://github.com/Yunhui-Gao) (yunhuigao@tsinghua.edu.cn)
 
 This code provides a simple MATLAB implementation of the extended ptychographical iterative engine (ePIE) with positional correction. The implementation is mostly based on the two following papers:
 
